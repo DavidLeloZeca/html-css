@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo elementos</title>
+    <style>
+        a{
+            color: rgb(217, 255, 0);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:visited{
+            color: red;
+        }
+        a:hover{
+            text-decoration: underline;
+            color: black;
+        }
+        a:active{
+            color: blue;
+        }
+        a::before{
+            content: '<=';
+        }
+        a::after{
+            content: '=>' ;
+        }
+    </style>
+</head>
+<body>
+    <h1>personalizando links</h1>
+    <ul>
+        <li><a href="">olá</a></li>
+        <li><a href="">meu</a></li>
+        <li><a href="">cão</a></li>
+    </ul>
+    <p>os pseudo elementos são incluido direitamente nos contuidos do site</p>
+</body>
+</html>
