@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabelas</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: aquamarine;
+        }
+
+        h1{
+            color: rgb(29, 5, 250);
+        }
+
+        table{
+            height: 400px;
+            width: 400px;
+            border-collapse: collapse;
+        }
+
+        tr{
+            background-color: rgb(248, 243, 243);
+        }
+
+        .pl{
+            background-color: gray;
+        }
+
+        td{
+            border: 5px solid rgb(69, 5, 245);
+            padding: 10px;
+            text-align: center;
+            vertical-align: top; /* alinhamento vertical*/
+        }
+    </style>
+</head>
+<body>
+    <!--
+    hieracquia das tabelas simples
+
+    table
+      table rows=linhas de tabelas
+         table header
+         table data=dados da tabela
+    -->
+    <h1>minha primeira tabela</h1>
+    <table>
+        <tr class="pl"><!--primeira linha-->
+            <td>A1</td>
+            <td>B1</td>
+            <td>C1</td>
+        </tr>
+        <tr><!--segunda linha-->
+            <td>A2</td>
+            <td>B2</td>
+            <td>C3</td>
+        </tr>
+        <tr><!--terceira linha-->
+            <td>A3</td>
+            <td>B3</td>
+            <td>C3</td>
+        </tr>
+        <tr><!--quarta linha-->
+            <td>A4</td>
+            <td>B4</td>
+            <td>C4</td>
+        </tr>
+        <tr><!--quinta linha-->
+            <td>A5</td>
+            <td style="background-color: yellow;">B5</td>
+        </tr>
+        <tr><!--sexta linha-->
+            <td style="background-color: rgb(255, 0, 170);">A6</td>
+            
+        </tr>
+    </table>
+</body>
+</html>

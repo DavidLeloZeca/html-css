@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabelas</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        caption{
+            font-size: 1.5em;
+            padding: 10px;
+            background-color: lightgray;
+        }
+
+        table{
+            width: 500px;
+            border-collapse: collapse;
+            position: relative;
+        }
+
+        td, th{
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .numero{
+            text-align: right;
+        }
+
+        thead{
+            background-color: gray;
+            color: white;
+        }
+
+        thead > tr > th{
+            background-color: rgb(70, 67, 67);
+            position: sticky;
+            top: -1px;
+        }
+
+        tbody tr:nth-child(odd){
+            background-color: lightgrey;
+        }
+
+        tbody tr:nth-child(even){
+            background-color: rgb(115, 211, 255);
+        }
+    </style>
+</head>
+<body>
+    <h1>uso de tabelas grandes</h1>
+
+    <!--
+    ANATOMIA PARA TABELAS GRANDES
+    table
+       caption
+       Thead
+          tr, td, th
+       Tbody
+          tr, td, th
+       Tfoot
+          tr, td, th
+    -->
+
+    <table>
+        <caption>População do brasil</caption>
+        <thead>
+            <tr>
+                <th scope="col">Estado</th>
+                <th scope="col" style="width: 50px;">População</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>São Paulo</td>
+                <td class="numero">45 919 049</td>
+            </tr>
+
+            <tr>
+                <td>Minas Gerais</td>
+                <td class="numero">21 168 791</td>
+            </tr>
+
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+
+            <tr>
+                <td>kkkkkkkkkkkk</td>
+                <td class="numero">17 264 943</td>
+            </tr>
+        </tbody>
+
+        <tfoot style="background-color: rgba(0, 0, 0, 0.781); color: white;">
+            <tr>
+                <th scope="row">Total de Habitantes</th>
+                <td class="numero"><strong>***********</strong></td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum, vitae libero! Maiores, nemo minima doloribus ipsa consequuntur nesciunt repellat saepe, itaque deserunt similique odio, voluptas eveniet praesentium animi reprehenderit tempore. Lorem ipsum dolor sit, amet consectetur adipisicing elit. At quia assumenda consequatur quo odit, veritatis neque quae necessitatibus aperiam magnam, nostrum commodi possimus a est dolore recusandae esse reiciendis expedita. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis voluptate ducimus minima hic beatae, unde eos cumque sequi ipsa qui tenetur omnis provident reiciendis totam. Numquam nobis officia explicabo vel. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad, sed voluptates labore itaque ex fuga esse eligendi, voluptatibus, perspiciatis laudantium ullam totam molestias corporis sunt iusto consequatur magni omnis earum? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus repellendus nemo debitis quia ratione quas velit at deserunt est sed et praesentium placeat, explicabo a natus. Culpa saepe deleniti fugit.</p>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum, vitae libero! Maiores, nemo minima doloribus ipsa consequuntur nesciunt repellat saepe, itaque deserunt similique odio, voluptas eveniet praesentium animi reprehenderit tempore. Lorem ipsum dolor sit, amet consectetur adipisicing elit. At quia assumenda consequatur quo odit, veritatis neque quae necessitatibus aperiam magnam, nostrum commodi possimus a est dolore recusandae esse reiciendis expedita. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis voluptate ducimus minima hic beatae, unde eos cumque sequi ipsa qui tenetur omnis provident reiciendis totam. Numquam nobis officia explicabo vel. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad, sed voluptates labore itaque ex fuga esse eligendi, voluptatibus, perspiciatis laudantium ullam totam molestias corporis sunt iusto consequatur magni omnis earum? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus repellendus nemo debitis quia ratione quas velit at deserunt est sed et praesentium placeat, explicabo a natus. Culpa saepe deleniti fugit.</p>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum, vitae libero! Maiores, nemo minima doloribus ipsa consequuntur nesciunt repellat saepe, itaque deserunt similique odio, voluptas eveniet praesentium animi reprehenderit tempore. Lorem ipsum dolor sit, amet consectetur adipisicing elit. At quia assumenda consequatur quo odit, veritatis neque quae necessitatibus aperiam magnam, nostrum commodi possimus a est dolore recusandae esse reiciendis expedita. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis voluptate ducimus minima hic beatae, unde eos cumque sequi ipsa qui tenetur omnis provident reiciendis totam. Numquam nobis officia explicabo vel. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad, sed voluptates labore itaque ex fuga esse eligendi, voluptatibus, perspiciatis laudantium ullam totam molestias corporis sunt iusto consequatur magni omnis earum? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus repellendus nemo debitis quia ratione quas velit at deserunt est sed et praesentium placeat, explicabo a natus. Culpa saepe deleniti fugit.</p>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum, vitae libero! Maiores, nemo minima doloribus ipsa consequuntur nesciunt repellat saepe, itaque deserunt similique odio, voluptas eveniet praesentium animi reprehenderit tempore. Lorem ipsum dolor sit, amet consectetur adipisicing elit. At quia assumenda consequatur quo odit, veritatis neque quae necessitatibus aperiam magnam, nostrum commodi possimus a est dolore recusandae esse reiciendis expedita. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis voluptate ducimus minima hic beatae, unde eos cumque sequi ipsa qui tenetur omnis provident reiciendis totam. Numquam nobis officia explicabo vel. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad, sed voluptates labore itaque ex fuga esse eligendi, voluptatibus, perspiciatis laudantium ullam totam molestias corporis sunt iusto consequatur magni omnis earum? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus repellendus nemo debitis quia ratione quas velit at deserunt est sed et praesentium placeat, explicabo a natus. Culpa saepe deleniti fugit.</p>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nostrum, vitae libero! Maiores, nemo minima doloribus ipsa consequuntur nesciunt repellat saepe, itaque deserunt similique odio, voluptas eveniet praesentium animi reprehenderit tempore. Lorem ipsum dolor sit, amet consectetur adipisicing elit. At quia assumenda consequatur quo odit, veritatis neque quae necessitatibus aperiam magnam, nostrum commodi possimus a est dolore recusandae esse reiciendis expedita. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis voluptate ducimus minima hic beatae, unde eos cumque sequi ipsa qui tenetur omnis provident reiciendis totam. Numquam nobis officia explicabo vel. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad, sed voluptates labore itaque ex fuga esse eligendi, voluptatibus, perspiciatis laudantium ullam totam molestias corporis sunt iusto consequatur magni omnis earum? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus repellendus nemo debitis quia ratione quas velit at deserunt est sed et praesentium placeat, explicabo a natus. Culpa saepe deleniti fugit.</p>
+</body>
+</html>
