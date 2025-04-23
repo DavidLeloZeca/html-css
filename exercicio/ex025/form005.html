@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulário</title>
+</head>
+<body>
+    <form action="cadastro.c" method="post" autocomplete="on">
+        <fieldset>
+            <legend>sexo</legend>
+            <label for="isexf"><input type="radio" name="sexo" id="isexf" checked>feminino <br></label>
+            <label for="isexm"><input type="radio" name="sexo" id="isexm">masculino</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Esportes favoritos</legend>
+            <label for="ifoot"><input type="checkbox" name="foot" id="ifoot" checked>footboll<br>
+            </label><label for="ibask"><input type="checkbox" name="bask" id="ibask">basketboll <br></label>
+            <label for="itenis"><input type="checkbox" name="tenis" id="itenis">tenis <br></label>
+            <label for="igolf"><input type="checkbox" name="gol" id="igolf">golf <br></label>
+        </fieldset>
+
+        <p>
+            <input type="submit" value="enviar">
+            <input type="reset" value="limpar">
+        </p>
+    </form>
+</body>
+</html>
