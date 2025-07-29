@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexible box</title>
+    <style>
+        div.contener{
+            background-color: rgb(49, 151, 240);
+
+            height: 300px;
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: space-around;
+            align-items: center;
+        }
+        div.itens{
+            background-color: aquamarine;
+            border: 1px solid black;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="contener">
+        <div class="itens">exemplo de bloco A</div>
+        <div class="itens">exemplo de bloco B</div>
+        <div class="itens">exemplo de bloco C</div>
+        <div class="itens">exemplo de bloco D</div>
+        <div class="itens">exemplo de bloco E</div>
+        <div class="itens">exemplo de bloco F</div>
+        <div class="itens">exemplo de bloco G</div>
+    </div>
+</body>
+</html>
